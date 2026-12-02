@@ -152,5 +152,19 @@
     "version": "1.17.0",
     "size_bytes": 425984,
     "release_date_utc": "2026-11-27T00:00:00Z"
+  },
+  "firmware 1.17.2.bin": {
+    "description": "[Fix] Access point is published when no saved WiFi can be joined, and phones can open the Web UI over it. <br>[Fix] Switching to another saved WiFi uses that network's own password. <br>[Fix] Serial WAdd uses ssid|password (comma no longer splits it)",
+    "type": "firmware",
+    "version": "1.17.2",
+    "size_bytes": 1319520,
+    "release_date_utc": "2026-11-27T05:48:28Z"
+  },
+  "spiffs 1.17.2.bin": {
+    "description": "[Fix] Access point is published when no saved WiFi can be joined, and phones can open the Web UI over it. <br>[Fix] Switching to another saved WiFi uses that network's own password. <br>[Fix] Serial WAdd uses ssid|password (comma no longer splits it)",
+    "type": "spiffs",
+    "version": "1.17.2",
+    "size_bytes": 425984,
+    "release_date_utc": "2026-11-27T05:48:28Z"
   }
 }
