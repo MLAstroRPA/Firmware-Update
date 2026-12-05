@@ -4,6 +4,14 @@ All notable changes to MLAstroRPA Webserver will be documented in this file.
 
 ---
 
+## [1.17.3] - 2026-12-03
+
+### Fixed — the station link is re-established automatically after losing it for more than 30 s (retry every 30 s, every 10 min while a client is attached to the access point, walking through the saved networks); previously a router reboot or a lost DHCP lease left the device without station for days until a manual reboot
+
+### Fixed — a station that associates but never receives an IP address is forced to re-associate after 45 s
+
+### Fixed — Align Az / Alt now follows the motor Reverse Direction setting, like the jog buttons (with Reverse on, flip the software reverse in the N.I.N.A. plugin once)
+
 ## [1.17.2] - 2026-11-27
 
 ### Fixed — the access point is now published when no saved station network can be joined: the retry gate no longer uses `softAPIP()` (Arduino pre-sets 192.168.4.1 for the AP netif), and the WiFi stack is re-initialised once before the AP is raised so its IP traffic works

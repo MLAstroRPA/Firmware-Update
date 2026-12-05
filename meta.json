@@ -166,5 +166,19 @@
     "version": "1.17.2",
     "size_bytes": 425984,
     "release_date_utc": "2026-11-27T05:48:28Z"
+  },
+  "firmware 1.17.3.bin": {
+    "description": "[Fix] Station reconnects automatically after the WiFi link drops.",
+    "type": "firmware",
+    "version": "1.17.3",
+    "size_bytes": 1323856,
+    "release_date_utc": "2026-12-05T12:12:36Z"
+  },
+  "spiffs 1.17.3.bin": {
+    "description": "[Fix] Station reconnects automatically after the WiFi link drops.",
+    "type": "spiffs",
+    "version": "1.17.3",
+    "size_bytes": 425984,
+    "release_date_utc": "2026-12-05T12:12:36Z"
   }
 }
