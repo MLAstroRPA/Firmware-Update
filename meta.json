@@ -1,116 +1,4 @@
 {
-  "firmware 1.9.0.bin": {
-    "description": "[New feat] Test mode: mute every error alert (pop-up + error beep); jog can be pressed repeatedly (no busy pop-up); a relative move locks the arrow buttons like an automatic run; default host name mlastrorpa.local. [Fix] the [WIFI][MDNS] up: line waits for the STA address. [UI] Travel Calibration / Sensorless Auto Tuning hidden, English-only hints",
-    "type": "firmware",
-    "version": "1.9.0",
-    "size_bytes": 1290368,
-    "release_date_utc": "2026-10-01T09:31:19Z"
-  },
-  "spiffs 1.9.0.bin": {
-    "description": "[New feat] Test mode: mute every error alert; continuous jogging; relative-move arrow lock; default host mlastrorpa.local. [Fix] mDNS log line after the STA address. [UI] Travel Calibration / Sensorless Auto Tuning hidden, English-only hints",
-    "type": "spiffs",
-    "version": "1.9.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-01T09:31:19Z"
-  },
-  "firmware 1.10.0.bin": {
-    "description": "[v1.10.0] [New feat] telemetry reports the STA signal strength (RSSI) so the Web UI header and the NINA plugin grade the signal bars from the real value. [Fix] a soft STOP now ramps both axes down with the configured deceleration instead of stopping the axis dead (the far target was cancelled at once), with a 2.5 s safety net. [UI] AP icon colour tuned; the release export reads its version from src/main.cpp.",
-    "type": "firmware",
-    "version": "1.10.0",
-    "size_bytes": 1291440,
-    "release_date_utc": "2026-10-01T16:27:42Z"
-  },
-  "spiffs 1.10.0.bin": {
-    "description": "[v1.10.0] [New feat] telemetry reports the STA signal strength (RSSI) so the Web UI header and the NINA plugin grade the signal bars from the real value. [Fix] a soft STOP now ramps both axes down with the configured deceleration instead of stopping the axis dead (the far target was cancelled at once), with a 2.5 s safety net. [UI] AP icon colour tuned.",
-    "type": "spiffs",
-    "version": "1.10.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-01T16:27:42Z"
-  },
-  "firmware 1.11.0.bin": {
-    "description": "feat: change the mDNS hostname over Serial - MDns:X command (FRAM save on Save&Reboot) + MDns telemetry token so the plugin can rename the device like the Web UI",
-    "type": "firmware",
-    "version": "1.11.0",
-    "size_bytes": 1292288,
-    "release_date_utc": "2026-10-05T16:03:10Z"
-  },
-  "spiffs 1.11.0.bin": {
-    "description": "feat: change the mDNS hostname over Serial - MDns:X command (FRAM save on Save&Reboot) + MDns telemetry token so the plugin can rename the device like the Web UI",
-    "type": "spiffs",
-    "version": "1.11.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-05T16:03:10Z"
-  },
-  "firmware 1.12.0.bin": {
-    "description": "WiFi history (last 5 networks stored and tried in order at boot); STOPPING/STOPPED statuses; fixed factory-reset password",
-    "type": "firmware",
-    "version": "1.12.0",
-    "size_bytes": 1298704,
-    "release_date_utc": "2026-10-06T11:06:20Z"
-  },
-  "spiffs 1.12.0.bin": {
-    "description": "WiFi history (last 5 networks stored and tried in order at boot); STOPPING/STOPPED statuses; fixed factory-reset password",
-    "type": "spiffs",
-    "version": "1.12.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-06T11:06:20Z"
-  },
-  "firmware 1.12.1.bin": {
-    "description": "fix: FACTORY RESET wipes the whole FRAM (saved WiFi networks, mDNS name, beep, mute-error); default AP password is password; no log prints WiFi/AP passwords; AP subnet mask validated correctly (no more bogus empty/invalid-in-FRAM line each boot); FRAM writes aligned to 32-byte pages; WebSocket log history is replayed to the plugin/PC as well, so the plugin System log matches the Web UI",
-    "type": "firmware",
-    "version": "1.12.1",
-    "size_bytes": 1298752,
-    "release_date_utc": "2026-10-07T02:50:42Z"
-  },
-  "spiffs 1.12.1.bin": {
-    "description": "fix: FACTORY RESET wipes the whole FRAM (saved WiFi networks, mDNS name, beep, mute-error); default AP password is password; no log prints WiFi/AP passwords; AP subnet mask validated correctly (no more bogus empty/invalid-in-FRAM line each boot); FRAM writes aligned to 32-byte pages; WebSocket log history is replayed to the plugin/PC as well, so the plugin System log matches the Web UI",
-    "type": "spiffs",
-    "version": "1.12.1",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-07T02:50:42Z"
-  },
-  "firmware 1.13.0.bin": {
-    "description": "Firmware 1.13.0 - beep volume with 4 levels (Off/Low/Medium/High), max motor RPM 50-300 (default 200), motor swap enabled by default",
-    "type": "firmware",
-    "version": "1.13.0",
-    "size_bytes": 1307616,
-    "release_date_utc": "2026-10-07T03:36:15Z"
-  },
-  "spiffs 1.13.0.bin": {
-    "description": "Web UI 1.13.0 - beep volume radios (Off/Low/Medium/High), Max Motor RPM 50-300 default 200, swap default ON, APPLY now applies beep volume",
-    "type": "spiffs",
-    "version": "1.13.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-07T03:36:15Z"
-  },
-  "firmware 1.14.0.bin": {
-    "description": "[New feat] Factory reset over Serial: token MLASTRO-FRAM-RESET! wipes FRAM without a handshake (used by Multi-ESP-Flasher right after flashing). [Docs] User manual refreshed.",
-    "type": "firmware",
-    "version": "1.14.0",
-    "size_bytes": 1307936,
-    "release_date_utc": "2026-10-07T09:47:35Z"
-  },
-  "spiffs 1.14.0.bin": {
-    "description": "[New feat] Factory reset over Serial: token MLASTRO-FRAM-RESET! wipes FRAM without a handshake (used by Multi-ESP-Flasher right after flashing). [Docs] User manual refreshed.",
-    "type": "spiffs",
-    "version": "1.14.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-07T09:47:35Z"
-  },
-  "firmware 1.15.0.bin": {
-    "description": "UI: the AP/WiFi password eye is now a small flat icon inside the field (minimal eye glyph - hidden = plain eye, revealed = struck through) and the Admin Config 'Change Password' button hugs its text. Fix: changing the admin password now reports the real result - the firmware reads FRAM back to confirm the write and logs the reason when a change is refused (wrong current password / invalid new length / FRAM write failed), and the Web UI keeps the failure message on screen longer",
-    "type": "firmware",
-    "version": "1.15.0",
-    "size_bytes": 1310576,
-    "release_date_utc": "2026-10-08T03:17:18Z"
-  },
-  "spiffs 1.15.0.bin": {
-    "description": "UI: the AP/WiFi password eye is now a small flat icon inside the field (minimal eye glyph - hidden = plain eye, revealed = struck through) and the Admin Config 'Change Password' button hugs its text. Fix: changing the admin password now reports the real result - the firmware reads FRAM back to confirm the write and logs the reason when a change is refused (wrong current password / invalid new length / FRAM write failed), and the Web UI keeps the failure message on screen longer",
-    "type": "spiffs",
-    "version": "1.15.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-10-08T03:17:18Z"
-  },
   "firmware 1.16.0.bin": {
     "description": "[v1.16.0] [New feat] OTA is blocked when the selected release has a different major version than the installed firmware - the Web UI explains it and opens the Firmware Update Tool (serial upload) instead. [UI] the Update modal is centered and fits the screen, only the version list scrolls, the selected version row is highlighted and the download icon sits in front of Package. [Changed] default backlash is now AZ 60000 / ALT 20000 steps.",
     "type": "firmware",
@@ -125,47 +13,19 @@
     "size_bytes": 425984,
     "release_date_utc": "2026-10-20T15:01:01Z"
   },
-  "firmware 1.16.1.bin": {
-    "description": "[v1.16.1] [Changed] hardcode disable stallguard (hardlimit). [UI] the CONTROL tab uses the new four-way triangle icon and its label stays readable on hover.",
+  "firmware 1.16.2.bin": {
+    "description": "[New] Max Motor RPM is set per axis (Az / Alt, 50-500). <br>[Changed] New factory defaults: Max RPM Az 300 / Alt 200, Az 16 microsteps, hold current 500 mA.",
     "type": "firmware",
-    "version": "1.16.1",
-    "size_bytes": 1310592,
-    "release_date_utc": "2026-11-04T12:19:09Z"
+    "version": "1.16.2",
+    "size_bytes": 1315264,
+    "release_date_utc": "2026-11-17T03:11:00Z"
   },
-  "spiffs 1.16.1.bin": {
-    "description": "[v1.16.1] [Changed] hardcode disable stallguard (hardlimit). [UI] the CONTROL tab uses the new four-way triangle icon and its label stays readable on hover.",
+  "spiffs 1.16.2.bin": {
+    "description": "[New] Max Motor RPM is set per axis (Az / Alt, 50-500). <br>[Changed] New factory defaults: Max RPM Az 300 / Alt 200, Az 16 microsteps, hold current 500 mA.",
     "type": "spiffs",
-    "version": "1.16.1",
+    "version": "1.16.2",
     "size_bytes": 425984,
-    "release_date_utc": "2026-11-04T12:19:09Z"
-  },
-  "firmware 1.17.0.bin": {
-    "description": "[New] Per-axis Max Motor RPM 50-500; Station SSID dropdown of saved networks. <br>[Fix] AP is published only after the station settles on the station channel; APPLY panic fixed. <br>[UI] Auto reload after REBOOT / FACTORY RESET",
-    "type": "firmware",
-    "version": "1.17.0",
-    "size_bytes": 1319520,
-    "release_date_utc": "2026-11-27T00:00:00Z"
-  },
-  "spiffs 1.17.0.bin": {
-    "description": "[New] Per-axis Max Motor RPM 50-500; Station SSID dropdown of saved networks. <br>[Fix] AP is published only after the station settles on the station channel; APPLY panic fixed. <br>[UI] Auto reload after REBOOT / FACTORY RESET",
-    "type": "spiffs",
-    "version": "1.17.0",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-11-27T00:00:00Z"
-  },
-  "firmware 1.17.2.bin": {
-    "description": "[Fix] Access point is published when no saved WiFi can be joined, and phones can open the Web UI over it. <br>[Fix] Switching to another saved WiFi uses that network's own password. <br>[Fix] Serial WAdd uses ssid|password (comma no longer splits it)",
-    "type": "firmware",
-    "version": "1.17.2",
-    "size_bytes": 1319520,
-    "release_date_utc": "2026-11-27T05:48:28Z"
-  },
-  "spiffs 1.17.2.bin": {
-    "description": "[Fix] Access point is published when no saved WiFi can be joined, and phones can open the Web UI over it. <br>[Fix] Switching to another saved WiFi uses that network's own password. <br>[Fix] Serial WAdd uses ssid|password (comma no longer splits it)",
-    "type": "spiffs",
-    "version": "1.17.2",
-    "size_bytes": 425984,
-    "release_date_utc": "2026-11-27T05:48:28Z"
+    "release_date_utc": "2026-11-17T03:11:00Z"
   },
   "firmware 1.17.3.bin": {
     "description": "[Fix] Station reconnects automatically after the WiFi link drops.",
